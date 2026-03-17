@@ -1,1 +1,3 @@
-praticando git e GitHub na aula do dia 17/03.
+pratica de git e GitHub na aula do dia 17/03.
+
+criando repositório 
